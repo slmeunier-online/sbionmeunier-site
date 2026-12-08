@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.sbionmeunier.com/sitemap.xml
+Sitemap: https://sbionmeunier.com/sitemap.xml
